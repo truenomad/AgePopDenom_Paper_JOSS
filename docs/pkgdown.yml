@@ -1,0 +1,9 @@
+pandoc: '3.2'
+pkgdown: 2.1.0
+pkgdown_sha: ~
+articles:
+  using_agepopdenom: using_agepopdenom.html
+last_built: 2025-01-17T09:25Z
+urls:
+  reference: https://yourusername.github.io/AgePopDenom/reference
+  article: https://yourusername.github.io/AgePopDenom/articles
