@@ -10,24 +10,26 @@ tags:
 authors:
   - name: Mohamed A. Yusuf
     orcid: 0000-0002-9339-4613
-    affiliation: 1
+    affiliation: "1, 2"
     corresponding: true
   - name: Victor A. Alegana
     orcid: 0000-0001-5177-9227
     affiliation: 1
   - name: Chibuzor Christopher Nnanatu
     orcid: 0000-0002-5841-3700
-    affiliation: "2, 3"
+    affiliation: "3, 4"
   - name: Andrew Tatem
     orcid: 0000-0002-7270-941X
-    affiliation: 2
+    affiliation: 3
 affiliations:
   - name: The World Health Organization Regional Office for Africa (WHO AFRO)
     index: 1
-  - name: WorldPop, School of Geography and Environmental Science, University of Southampton, Southampton, United Kingdom
+  - name: Applied Health Analytics for Delivery and Innovation, Nairobi, Kenya
     index: 2
-  - name: Department of Statistics, Nnamdi Azikiwe University, Awka, Nigeria
+  - name: WorldPop, School of Geography and Environmental Science, University of Southampton, Southampton, United Kingdom
     index: 3
+  - name: Department of Statistics, Nnamdi Azikiwe University, Awka, Nigeria
+    index: 4
 date: 8 July 2025
 bibliography: references.bib
 ---
